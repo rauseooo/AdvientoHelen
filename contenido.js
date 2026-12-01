@@ -1,12 +1,12 @@
 //aqui va lo que sale cada dia
 //tipos: "mensaje", "foto", "cancion", "cupon", "frase", "lista", "raspa", "voz", "globos", "puzzle", "pregunta", "carta", "galleta", "quiz", "ruleta", "nieve", "arbol", "carrusel", "candado", "adivina", "planes", "contador", "chat"
-//fotos: van en la carpeta fotos, ej imagen: "fotos/dia1.jpg" (ojo con mayusculas)
-//audios: van en la carpeta musica, ej audio: "musica/cancion.m4a"
+//fotos: van en la misma carpeta que index.html, ej imagen: "dia1.jpg" (ojo con mayusculas)
+//audios: igual, en la misma carpeta, ej audio: "cancion.m4a"
 //los dias que no esten aqui muestran "tu sorpresa viene en camino"
 
 const dias = {
-  1:  { tipo: "foto", titulo: "Nosotros", imagen: "fotos/FotosDos.jpeg" },
-  2:  { tipo: "foto", titulo: "", imagen: "fotos/CumpleVida.jpeg", efecto: "escribir", texto: "Hoy es el cumpleaños del amor de tu vida (¿qué me vas a regalar?)" },
+  1:  { tipo: "foto", titulo: "Nosotros", imagen: "FotosDos.jpeg" },
+  2:  { tipo: "foto", titulo: "", imagen: "CumpleVida.jpeg", efecto: "escribir", texto: "Hoy es el cumpleaños del amor de tu vida (¿qué me vas a regalar?)" },
   3:  {
     tipo: "quiz",
     titulo: "¿Cuánto recuerdas de nosotros?",
@@ -19,9 +19,9 @@ const dias = {
   },
   4:  { tipo: "cupon", titulo: "", vale: "Un beso, un abrazo y un mordisco en el pescuezo", texto: "Canjeable cuando tú quieras 😘" },
   5:  { tipo: "frase", titulo: "", frase: "Un hombre enamorado es capaz de cualquier locura, pero sobre todo de la más hermosa: envejecer a tu lado.", autor: "Gabriel García Márquez", texto: "Por todos los años que tenemos juntos y por los que nos faltan hasta envejecer, pero siempre el uno con el otro." },
-  6:  { tipo: "foto", titulo: "", imagen: "fotos/FotoSopa.jpg", texto: "Hoy domingo, te regalo una sopa de las que te encantan mi mor" },
+  6:  { tipo: "foto", titulo: "", imagen: "FotoSopa.jpg", texto: "Hoy domingo, te regalo una sopa de las que te encantan mi mor" },
   7:  { tipo: "globos", titulo: "", palabras: ["Te", "amo", "hasta", "el", "infinito", "y", "más", "allá"] },
-  8:  { tipo: "puzzle", titulo: "Arma nuestra familia", imagen: "fotos/FotoFamilia.jpeg", texto: "Me encanta la familia que hemos formado juntos" },
+  8:  { tipo: "puzzle", titulo: "Arma nuestra familia", imagen: "FotoFamilia.jpeg", texto: "Me encanta la familia que hemos formado juntos" },
   9:  { tipo: "vieja", titulo: "El juego de la vieja para mi viejita", victoria: "¡Ganaste, mi viejita! 🏆" },
   10: { tipo: "destacado", titulo: "", frase: "Tú eres mi fuerza" },
   11: {
@@ -33,7 +33,7 @@ const dias = {
     desdeTexto: "7 de enero de 2006",
     texto: "Cada segundo a tu lado ha valido la pena"
   },
-  12: { tipo: "raspa", titulo: "", imagen: "fotos/NuestrosHijos.jpeg", texto: "Ellos son los mejores hijos que la vida nos regaló" },
+  12: { tipo: "raspa", titulo: "", imagen: "NuestrosHijos.jpeg", texto: "Ellos son los mejores hijos que la vida nos regaló" },
   13: {
     tipo: "chat",
     titulo: "",
@@ -95,7 +95,7 @@ const dias = {
     tipo: "voz",
     titulo: "¿Te acuerdas de nuestro momento más bonito?",
     //el audio se convirtio de .ogg a .wav para que suene en android, iphone y compu
-    audio: "musica/MomentoFeliz.wav",
+    audio: "MomentoFeliz.wav",
     auto: true,
     pregunta: true,
     respuesta: "Yo también, mi mor. Lo llevo siempre conmigo ❤️"
@@ -144,7 +144,7 @@ const dias = {
     autor: "Sam Keen",
     texto: "Esta frase me recuerda lo bonito que es amar cuando es con la persona correcta al lado, y tú, mi mor, eres mi persona correcta. Te amo hasta el infinito y más allá."
   },
-  22: { tipo: "cancion", titulo: "", cancion: "Locos de amor", artista: "", audio: "musica/LocosDeAmor.m4a", texto: "Esta canción me recuerda lo enamorado que estoy de ti todos los días" },
+  22: { tipo: "cancion", titulo: "", cancion: "Locos de amor", artista: "", audio: "LocosDeAmor.m4a", texto: "Esta canción me recuerda lo enamorado que estoy de ti todos los días" },
   23: { tipo: "pregunta", titulo: "", pregunta: "¿Soy el amor de tu vida?", corazon: true, resumen: "Soy el amor de tu vida", texto: "Lo sabía 😘 Tú también eres el amor de mi vida" },
   24: {
     tipo: "carta",
